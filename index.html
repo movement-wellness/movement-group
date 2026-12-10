@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>movement - ימי בריאות ו-wellness לארגונים</title>
+<meta name="description" content="ימי בריאות ממוקדים ותוכנית בריאות שנתית 360° לארגונים - movement">
+<meta property="og:title" content="movement - ימי בריאות ו-wellness לארגונים">
+<meta property="og:description" content="ימי בריאות ממוקדים או מעטפת מלאה הכוללת בניית תוכנית בריאות שנתית לארגון.">
+<meta property="og:image" content="c686120902295c3b9de0b6f5aa94c3ec.jpg">
+<link rel="icon" href="c05a07db9715db15a671516706312bb4.png">
+<style>
+@font-face{font-family:"Simpler";src:url(1026e1de5c6e9868db74c949d98d2b33.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Simpler";src:url(9c118c70c3570f4b67cbbba4c4f78a8d.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Simpler";src:url(c7860e3d0e7bb8982d206de11e2d972f.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Simpler";src:url(240123b5239637f7e1223393d25ee015.woff2) format("woff2");font-weight:900;font-display:swap}
+body{margin:0;background:#ffffff}
+a{color:#040502}a:hover{color:#2c2d30}
+img,video{display:block}
+@keyframes mvx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mvxr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes mvup{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.mv-run{animation:mvx 24s linear infinite}.mv-runr{animation:mvxr 26s linear infinite}.mv-slow{animation:mvx 34s linear infinite}
+.mv-run:hover,.mv-runr:hover,.mv-slow:hover{animation-play-state:paused}
+.mv-in{animation:mvup 900ms cubic-bezier(.16,1,.3,1) both}.mv-in2{animation:mvup 900ms 150ms cubic-bezier(.16,1,.3,1) both}.mv-in3{animation:mvup 900ms 300ms cubic-bezier(.16,1,.3,1) both}
+.mv-logo{filter:grayscale(1);opacity:.7;transition:all 200ms}.mv-logo:hover{filter:none;opacity:1}
+.mv-card{transition:transform 250ms cubic-bezier(.16,1,.3,1),box-shadow 250ms}.mv-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(4,5,2,.18)}
+.mv-zoom{overflow:hidden}.mv-zoom img{transition:transform 700ms cubic-bezier(.16,1,.3,1)}.mv-zoom:hover img{transform:scale(1.07)}
+.mv-btn{transition:transform 150ms,background 150ms}.mv-btn:hover{transform:translateY(-2px)}
+html.mv-js .mv-rv{opacity:0;transform:translateY(28px);transition:opacity 800ms ease,transform 900ms cubic-bezier(.16,1,.3,1)}html.mv-js .mv-rv.is-in{opacity:1;transform:none}
+html.mv-js .mv-fd{opacity:0;transform:translateY(26px);transition:opacity 700ms ease var(--d,0ms),transform 800ms cubic-bezier(.16,1,.3,1) var(--d,0ms)}html.mv-js .mv-fd.is-in{opacity:1;transform:none}
+.mv-draw path{stroke-dasharray:32;stroke-dashoffset:0}html.mv-js .mv-fd .mv-draw path{stroke-dashoffset:32;transition:stroke-dashoffset 600ms ease calc(var(--d,0ms) + 450ms)}html.mv-js .mv-fd.is-in .mv-draw path{stroke-dashoffset:0}
+.mv-bar{background:linear-gradient(#040502,#040502) no-repeat 100% 96%/100% .09em;padding-bottom:2px}html.mv-js .mv-bar{background-size:0% .09em;transition:background-size 900ms cubic-bezier(.16,1,.3,1) 400ms}html.mv-js .is-in .mv-bar{background-size:100% .09em}
+.mv-ov{font-size:14px;font-weight:700;letter-spacing:.14em;color:#6c6d72}
+.mv-h2{margin:0;font-size:clamp(32px,4vw,52px);font-weight:900;line-height:1.08;letter-spacing:-.02em;color:#040502}
+.mv-vid{margin:0;display:flex;flex-direction:column;gap:10px}.mv-vid video{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:14px;background:#040502}.mv-vid figcaption{display:flex;flex-direction:column;gap:2px}.mv-vid b{font-size:13px;font-weight:700;letter-spacing:.12em;color:#6c6d72}.mv-vid span{font-size:17px;font-weight:700;color:#040502;line-height:1.25}
+.mv-item{transition:background 250ms,transform 250ms}.mv-item:hover{background:#ffffff;transform:translateY(-4px)}
+.mv-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.mv-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:860px){.mv-g2,.mv-g3{grid-template-columns:minmax(0,1fr)}}
+.mv-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}@media (max-width:980px){.mv-g4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.mv-g4{grid-template-columns:minmax(0,1fr)}}
+.mv-g5{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}@media (max-width:980px){.mv-g5{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:560px){.mv-g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion: reduce){.mv-run,.mv-runr,.mv-slow,.mv-in,.mv-in2,.mv-in3{animation:none}html.mv-js .mv-rv,html.mv-js .mv-fd{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<div dir="rtl" style="font-family: Simpler, Heebo, system-ui, sans-serif; color: #1f2022; background: #ffffff; line-height: 1.5; overflow-x: hidden">
+
+<header style="position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid #dfe2e6">
+<div style="max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<img src="c05a07db9715db15a671516706312bb4.png" alt="movement" style="height: 30px; width: auto">
+<nav style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 16px; font-weight: 600">
+<a href="#solutions" style="text-decoration: none; color: #2c2d30">wellness 360°</a>
+<a href="#videos" style="text-decoration: none; color: #2c2d30">מהשטח</a>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="text-decoration: none; background: #040502; color: #ffffff; padding: 12px 24px; border-radius: 999px; font-weight: 700">השאירו פרטים</a>
+</nav>
+</div>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 40px 24px 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div class="mv-in mv-ov">בריאות · אנרגיה · רווחה - ישירות למקום העבודה</div>
+<h1 class="mv-in2" style="margin: 0; font-size: clamp(44px, 5.6vw, 76px); font-weight: 900; line-height: 1.02; letter-spacing: -0.02em; color: #040502">לא עוד פעילות.<br>wellness מקצה לקצה.</h1>
+<p class="mv-in3" style="margin: 0; font-size: 21px; color: #2c2d30; max-width: 520px">מעטפת wellness של 360°, שמתוכננת בדיוק לפי ה-DNA של הארגון והעובדים שלכם. הכל תחת קורת גג אחת.</p>
+<div class="mv-in3" style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="text-decoration: none; background: #040502; color: #ffffff; padding: 16px 30px; border-radius: 999px; font-size: 18px; font-weight: 700">בואו נבנה לכם תוכנית</a>
+<a href="#solutions" class="mv-btn" style="text-decoration: none; border: 2px solid #040502; color: #040502; padding: 14px 28px; border-radius: 999px; font-size: 18px; font-weight: 700">מה נוכל ליצור יחד</a>
+</div>
+</div>
+<div class="mv-in2" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; width: 100%; max-width: 440px; align-self: center; aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden; background: #eff3f6">
+
+<img class="mv-slide" src="c686120902295c3b9de0b6f5aa94c3ec.jpg" alt="יוגה על הגג · O-TECH" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 1; transform: scale(1.02)">
+
+<img class="mv-slide" src="884b4fd469f2302527f39958bd0b29b6.jpg" alt="שיעור יוגה · כלמוביל" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="854ec7e0aa269bd81093673934ff3b3c.jpg" alt="חדר כושר ארגוני" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="15c8b9cc6c2df1129247bcecb93e48ca.jpg" alt="מדידות InBody · כלמוביל" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="5b5d93da8fe45c295ee94e7af49c18e8.jpg" alt="פינת פירות · ZIM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="63c15bc475d1dff83229aba0f404976c.jpg" alt="יום חיסונים · KPMG" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="269d796d490533085c812ba6d11efb4b.jpg" alt="שיעור יוגה · כלמוביל" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="cfd4513787faddc0125fe9fb00044151.jpg" alt="התאוששות ושרוולי לחץ · ZIM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="1d1d6b1ba44d454cd2fda4facb0f10fe.jpg" alt="יריד עיניים · Priority" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="dfa559bfd47a444147d65386a944a982.jpg" alt="פאנל גיל המעבר · אסם" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="4472c5c5c276250e41846494617321ba.jpg" alt="עיסויים · בזק בינלאומי" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="00d444abaf319e2c0dd036128c280b12.jpg" alt="חודש המודעות · CyberArk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="4d5e3c5f68673d549ea2c34ee5ddca9b.jpg" alt="טורניר פאדל · SAP" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="f44368e6b312765831c13bf1a2df9c49.jpg" alt="בר בריאות · ZIM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="ac260fb2d883d64928e682d32b518ed6.jpg" alt="חודש המודעות · רכבת ישראל" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="33d6989062001fe16b21982fc2dcbeee.jpg" alt="Pink October · Factory 54" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<img class="mv-slide" src="b9311abef6b4255c6ffa5b38322cafb9.jpg" alt="הרצאה · ZIM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: opacity 700ms ease, transform 3000ms linear; opacity: 0; transform: scale(1)">
+
+<button type="button" aria-label="לתמונה הבאה" data-next style="position: absolute; inset: 0; background: transparent; border: 0; padding: 0; cursor: pointer"></button>
+<button type="button" aria-label="לתמונה הקודמת" data-prev class="mv-btn" style="position: absolute; top: 50%; right: 14px; margin-top: -24px; width: 48px; height: 48px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.92); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+<button type="button" aria-label="לתמונה הבאה" data-next class="mv-btn" style="position: absolute; top: 50%; left: 14px; margin-top: -24px; width: 48px; height: 48px; border-radius: 999px; border: 0; background: rgba(255,255,255,0.92); cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+<div style="position: absolute; right: 16px; bottom: 16px; background: rgba(4,5,2,0.8); color: #ffffff; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 700; pointer-events: none" id="mv-cap">יוגה על הגג · O-TECH</div>
+</div>
+<div style="display: flex; gap: 6px; justify-content: center; flex-wrap: wrap">
+
+<button class="mv-dot" type="button" aria-label="תמונה 1" data-go="0" style="width: 28px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #040502"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 2" data-go="1" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 3" data-go="2" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 4" data-go="3" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 5" data-go="4" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 6" data-go="5" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 7" data-go="6" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 8" data-go="7" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 9" data-go="8" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 10" data-go="9" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 11" data-go="10" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 12" data-go="11" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 13" data-go="12" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 14" data-go="13" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 15" data-go="14" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 16" data-go="15" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+<button class="mv-dot" type="button" aria-label="תמונה 17" data-go="16" style="width: 10px; height: 10px; border-radius: 999px; border: 0; padding: 0; cursor: pointer; transition: all 250ms; background: #c7c8cc"></button>
+
+</div>
+</div>
+</section>
+
+<section style="background: #eff3f6; padding: 28px 0; overflow: hidden">
+<div class="mv-ov" style="text-align: center; margin-bottom: 22px">ארגונים שכבר זזים איתנו</div>
+<div dir="ltr" style="overflow: hidden; width: 100%">
+<div class="mv-run" style="display: flex; gap: 16px; width: max-content; align-items: center">
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="6b25735a018334e0dcd56c30991343ff.svg" alt="רכבת ישראל" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="cf7c1aaa71de6499f91823333d8f902f.png" alt="Factory 54" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="d8fbbeae57c77929f553321159a31bf5.svg" alt="ZIM" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="70f32c38bc7539e1efb2d9ec4751d3cc.svg" alt="SAP" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="2fee52c0fb5ade5b245e526154684023.png" alt="אסם" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="5ba003058e38ddee56153a1691007852.svg" alt="CyberArk" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="6a55484480c524e08c74ce250ed6b00e.png" alt="אמדוקס" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="90867123273db003d8b1c01028472b3f.png" alt="בזק בינלאומי" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="92fad5f2c4a40a14f94d214ddaab371c.png" alt="סופר-פארם" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+
+<span class="mv-logo" style="font-size: 22px; font-weight: 900; color: #2c2d30; letter-spacing: -0.01em; text-align: center; line-height: 1.1">KPMG</span>
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="e940a06f306f9a39553f7d37e500dfa6.png" alt="קבוצת עזריאלי" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="8b1ab5624e548bca532cdb5a981c6ec6.png" alt="Novo Nordisk" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="4302f8527d4fc4c65ff7a0bedc0ea07f.png" alt="PassportCard" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="59d96cd874ecc0068c42fd7028bc64cb.png" alt="כלמוביל" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="726b8e429fa02df73b6236e3a4f94017.png" alt="Priority" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="5e107ed3a6304078699bfdc6adc4d99e.png" alt="אנרגיאן" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="801e168fad28ead0ff820b77d998a6f4.png" alt="SysAid" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="71da4d4f07e5a0e6d46608ffacf4fdb2.png" alt="Moovit" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="b71f6764bbbe56ab9737783fc90c53ea.png" alt="Honeycomb" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="6b25735a018334e0dcd56c30991343ff.svg" alt="רכבת ישראל" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="cf7c1aaa71de6499f91823333d8f902f.png" alt="Factory 54" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="d8fbbeae57c77929f553321159a31bf5.svg" alt="ZIM" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="70f32c38bc7539e1efb2d9ec4751d3cc.svg" alt="SAP" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="2fee52c0fb5ade5b245e526154684023.png" alt="אסם" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="5ba003058e38ddee56153a1691007852.svg" alt="CyberArk" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="6a55484480c524e08c74ce250ed6b00e.png" alt="אמדוקס" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="90867123273db003d8b1c01028472b3f.png" alt="בזק בינלאומי" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="92fad5f2c4a40a14f94d214ddaab371c.png" alt="סופר-פארם" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+
+<span class="mv-logo" style="font-size: 22px; font-weight: 900; color: #2c2d30; letter-spacing: -0.01em; text-align: center; line-height: 1.1">KPMG</span>
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="e940a06f306f9a39553f7d37e500dfa6.png" alt="קבוצת עזריאלי" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="8b1ab5624e548bca532cdb5a981c6ec6.png" alt="Novo Nordisk" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="4302f8527d4fc4c65ff7a0bedc0ea07f.png" alt="PassportCard" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="59d96cd874ecc0068c42fd7028bc64cb.png" alt="כלמוביל" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="726b8e429fa02df73b6236e3a4f94017.png" alt="Priority" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="5e107ed3a6304078699bfdc6adc4d99e.png" alt="אנרגיאן" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="801e168fad28ead0ff820b77d998a6f4.png" alt="SysAid" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="71da4d4f07e5a0e6d46608ffacf4fdb2.png" alt="Moovit" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+<div style="flex: 0 0 auto; width: 200px; height: 96px; background: #ffffff; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 20px; box-sizing: border-box">
+<img class="mv-logo" src="b71f6764bbbe56ab9737783fc90c53ea.png" alt="Honeycomb" style="max-height: 52px; max-width: 160px; width: auto; height: auto; object-fit: contain">
+
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 60px 24px; display: flex; flex-direction: column; gap: 28px">
+<div class="mv-rv" style="display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center">
+<div class="mv-ov">למי זה מתאים</div>
+<h2 class="mv-h2">רוצים שהעובדים ירגישו שהם מקבלים <span class="mv-bar">ערך אמיתי</span>?</h2>
+<p style="margin: 0; font-size: 20px; color: #6c6d72">אז movement בדיוק בשבילכם. אנחנו הכתובת של:</p>
+</div>
+<div class="mv-g3" style="background: #eff3f6; border-radius: 22px; padding: 10px; gap: 10px">
+<div class="mv-fd" style="--d: 0ms; display: flex"><div class="mv-item" style="flex: 1; padding: 30px 28px; display: flex; flex-direction: column; gap: 12px; border-radius: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="mv-draw" style="width: 52px; height: 52px; border-radius: 999px; background: #040502; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span style="font-size: 44px; font-weight: 900; color: #a8a9ad; line-height: 1">01</span></div>
+<strong style="font-size: 23px; font-weight: 900; color: #040502; line-height: 1.2">מנהלות רווחה</strong>
+<span style="font-size: 17px; color: #2c2d30">שרוצות שהעובדים ירגישו ערך משמעותי מהארגון, ומחזקות את מיתוג המעסיק.</span>
+</div></div>
+<div class="mv-fd" style="--d: 250ms; display: flex"><div class="mv-item" style="flex: 1; padding: 30px 28px; display: flex; flex-direction: column; gap: 12px; border-radius: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="mv-draw" style="width: 52px; height: 52px; border-radius: 999px; background: #040502; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span style="font-size: 44px; font-weight: 900; color: #a8a9ad; line-height: 1">02</span></div>
+<strong style="font-size: 23px; font-weight: 900; color: #040502; line-height: 1.2">מנכ"לים וסמנכ"לים</strong>
+<span style="font-size: 17px; color: #2c2d30">שמחפשים ליצור נאמנות ומחויבות אצל העובדים.</span>
+</div></div>
+<div class="mv-fd" style="--d: 500ms; display: flex"><div class="mv-item" style="flex: 1; padding: 30px 28px; display: flex; flex-direction: column; gap: 12px; border-radius: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="mv-draw" style="width: 52px; height: 52px; border-radius: 999px; background: #040502; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span style="font-size: 44px; font-weight: 900; color: #a8a9ad; line-height: 1">03</span></div>
+<strong style="font-size: 23px; font-weight: 900; color: #040502; line-height: 1.2">ארגונים שמבינים ש-בריאות = פרודוקטיביות</strong>
+<span style="font-size: 17px; color: #2c2d30">ומשקיעים בעובדים כחלק מהאסטרטגיה, לא כעוד הטבה.</span>
+</div></div>
+</div>
+</section>
+
+<section id="solutions" style="background: #040502; color: #ffffff; padding: 60px 0; overflow: hidden">
+<div class="mv-rv" style="max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 820px">
+<div class="mv-ov" style="color: #a8a9ad">WELLNESS 360°</div>
+<h2 class="mv-h2" style="color: #ffffff">שתי דרכים להביא בריאות לארגון.</h2>
+<p style="margin: 0; font-size: 19px; color: #c7c8cc">ימי בריאות ממוקדים, או מעטפת מלאה הכוללת בניית תוכנית בריאות שנתית לארגון. ובשתיהן: ייעוץ, ליווי ופעילות מלאה מקצה לקצה.</p>
+</div>
+<div class="mv-g2">
+<div class="mv-fd" style="--d: 0ms; display: flex"><div class="mv-card mv-zoom" style="flex: 1; background: #161719; color: #ffffff; border-radius: 18px; display: flex; flex-direction: column">
+<img src="7e5f0dea4eacf78541b6535cd27be623.jpg" alt="שיעור יוגה לעובדים ביום בריאות" style="width: 100%; height: 290px; object-fit: cover; object-position: center 47%">
+<div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #a8a9ad">01 · אירוע חד-פעמי</div>
+<h3 style="margin: 0; font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -0.01em">ימי בריאות ואירועי wellness</h3>
+<p style="margin: 0; font-size: 17px; color: #c7c8cc">יום שלם של בריאות ואנרגיה, שמגיע עד אליכם למשרד.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 17px; color: #ffffff"><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>בדיקות רפואיות במקום: שד, עור, טרום סוכרת, חיסונים</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>הרצאות ופאנלים עם מומחים</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>תזונה, עיסויים ועמדות התאוששות</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>ימי ספורט וכיף, טורנירים ופעילויות גיבוש</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>ימים נושאיים: יום האישה, חודש המודעות ועוד</span></li></ul>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="margin-top: auto; align-self: flex-start; text-decoration: none; background: #ffffff; color: #040502; padding: 13px 24px; border-radius: 999px; font-size: 16px; font-weight: 700">לתכנון יום בריאות</a>
+</div>
+</div></div>
+<div class="mv-fd" style="--d: 250ms; display: flex"><div class="mv-card mv-zoom" style="flex: 1; background: #ffffff; color: #040502; border-radius: 18px; display: flex; flex-direction: column">
+<img src="2b9f41f20ace1fe3c1b809d8500e8286.jpg" alt="מדיטציה במציאות מדומה לעובדי אסם" style="width: 100%; height: 290px; object-fit: cover; object-position: center 72%">
+<div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #6c6d72">02 · לאורך כל השנה</div>
+<h3 style="margin: 0; font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -0.01em">תוכנית בריאות שנתית 360°</h3>
+<p style="margin: 0; font-size: 17px; color: #2c2d30">"חליפה בריאותית" תפורה לערכים, למטרות ולצרכים של הארגון.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 17px; color: #040502"><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>ייעוץ ובניית תמהיל הבריאות של הארגון</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>הקמה וניהול חדרי כושר וחוגים</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>ימי בריאות ואירועים לאורך כל השנה</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>שירותים רפואיים משלימים בשיתוף איכילוב WELL</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#040502" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 4px"><path d="M20 6 9 17l-5-5"/></svg><span>ליווי שוטף, מדידה ושיפור</span></li></ul>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="margin-top: auto; align-self: flex-start; text-decoration: none; background: #040502; color: #ffffff; padding: 13px 24px; border-radius: 999px; font-size: 16px; font-weight: 700">לבניית תוכנית שנתית</a>
+</div>
+</div></div>
+</div>
+</div>
+<div dir="ltr" style="overflow: hidden; width: 100%; margin-top: 32px">
+<div class="mv-runr" style="display: flex; gap: 12px; width: max-content">
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">בדיקות כירורג שד</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">בדיקות עור</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">טרום סוכרת</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">חיסוני שפעת</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">מדידות InBody</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">שרוולי לחץ</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">מסכות פנים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">אקומיינד</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ירידי עיניים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ייעוץ תזונאיות</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">עיסויים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">יוגה</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">הרצאות ופאנלים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">חדרי כושר וחוגים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">טורנירים וימי ספורט</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ברי בריאות</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">בדיקות כירורג שד</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">בדיקות עור</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">טרום סוכרת</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">חיסוני שפעת</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">מדידות InBody</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">שרוולי לחץ</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">מסכות פנים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">אקומיינד</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ירידי עיניים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ייעוץ תזונאיות</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">עיסויים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">יוגה</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">הרצאות ופאנלים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">חדרי כושר וחוגים</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">טורנירים וימי ספורט</span>
+
+<span dir="rtl" style="flex: 0 0 auto; border: 1px solid rgba(255,255,255,0.24); border-radius: 999px; padding: 10px 22px; font-size: 17px; font-weight: 600; color: #ffffff; white-space: nowrap">ברי בריאות</span>
+
+</div>
+</div>
+</section>
+
+<section id="work" style="padding: 60px 0; overflow: hidden">
+<div class="mv-rv" style="max-width: 1280px; margin: 0 auto 28px; padding: 0 24px; display: flex; flex-direction: column; gap: 24px">
+<div id="mv-count-box" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px">
+<div class="mv-ov" style="margin-bottom: 8px">תיק עבודות</div>
+<div style="font-size: 22px; font-weight: 700; color: #6c6d72">מעל</div>
+<div dir="ltr" style="font-size: clamp(88px, 12vw, 160px); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em; color: #040502; font-variant-numeric: tabular-nums">+<span id="mv-count">0</span></div>
+<div style="font-size: clamp(22px, 2.4vw, 30px); font-weight: 700; color: #040502">לקוחות עסקיים עובדים עם קבוצת movement</div>
+<div style="font-size: 17px; color: #6c6d72">מאז 2004, ביניהם הארגונים המובילים בישראל</div>
+</div>
+</div>
+<div dir="ltr" style="overflow: hidden; width: 100%; display: flex; flex-direction: column; gap: 12px">
+<div class="mv-run" style="display: flex; gap: 12px; width: max-content">
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="7c9e92557e19d9bd219e774aaebe2f65.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="a03262ad44acbf5d31d74a5fa43d36d2.jpg" alt="אסם" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">אסם</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="a3c2214e0ef79cae862e79f95fb8f9ab.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="ac260fb2d883d64928e682d32b518ed6.jpg" alt="רכבת ישראל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">רכבת ישראל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="44603b13cbbe5902296d424d85dc31bf.jpg" alt="בזק בינלאומי" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">בזק בינלאומי</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="da7c3a4f9168bdce63012f58faf81da2.jpg" alt="SAP" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">SAP</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e89e41b149f6fd4313e75a0f74f6e5f8.jpg" alt="Priority" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Priority</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="9d326f90cb987c7dfc71f8fa9b264c99.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="702a4c8fbf5ed99fb9379cff111c0e69.jpg" alt="KPMG" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">KPMG</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="96429ac22b2653bdefb5690876396c90.jpg" alt="Candex" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Candex</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="256944cf3e46ae917e00f6640150a7ef.jpg" alt="נתיב העשרה" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">נתיב העשרה</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="7c9e92557e19d9bd219e774aaebe2f65.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="a03262ad44acbf5d31d74a5fa43d36d2.jpg" alt="אסם" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">אסם</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="a3c2214e0ef79cae862e79f95fb8f9ab.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="ac260fb2d883d64928e682d32b518ed6.jpg" alt="רכבת ישראל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">רכבת ישראל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="44603b13cbbe5902296d424d85dc31bf.jpg" alt="בזק בינלאומי" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">בזק בינלאומי</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="da7c3a4f9168bdce63012f58faf81da2.jpg" alt="SAP" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">SAP</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e89e41b149f6fd4313e75a0f74f6e5f8.jpg" alt="Priority" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Priority</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="9d326f90cb987c7dfc71f8fa9b264c99.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="702a4c8fbf5ed99fb9379cff111c0e69.jpg" alt="KPMG" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">KPMG</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="96429ac22b2653bdefb5690876396c90.jpg" alt="Candex" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Candex</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="256944cf3e46ae917e00f6640150a7ef.jpg" alt="נתיב העשרה" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">נתיב העשרה</span></div>
+
+</div>
+<div class="mv-runr" style="display: flex; gap: 12px; width: max-content">
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e6b2df787043acf2b50680e200bb099f.jpg" alt="Factory 54" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Factory 54</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="b9311abef6b4255c6ffa5b38322cafb9.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="15c8b9cc6c2df1129247bcecb93e48ca.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="45c7004fd7eecd74906df173f50e6be1.jpg" alt="CyberArk" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">CyberArk</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="4472c5c5c276250e41846494617321ba.jpg" alt="בזק בינלאומי" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">בזק בינלאומי</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="f335659c3add53a11cff8731c3d22c75.jpg" alt="אסם" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">אסם</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e91653451395872a410bd0936e37d985.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="963efa182e8e0684e53a0e83be701e40.jpg" alt="SAP" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">SAP</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="ae2c079dec8b097b8aa148f3614a1344.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="25c7862ebc68a771c32d62e45bc700ef.jpg" alt="Candex" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Candex</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="2c234a000d829386fccb40c1df7d2328.jpg" alt="נתיב העשרה" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">נתיב העשרה</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e6b2df787043acf2b50680e200bb099f.jpg" alt="Factory 54" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Factory 54</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="b9311abef6b4255c6ffa5b38322cafb9.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="15c8b9cc6c2df1129247bcecb93e48ca.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="45c7004fd7eecd74906df173f50e6be1.jpg" alt="CyberArk" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">CyberArk</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="4472c5c5c276250e41846494617321ba.jpg" alt="בזק בינלאומי" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">בזק בינלאומי</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="f335659c3add53a11cff8731c3d22c75.jpg" alt="אסם" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">אסם</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="e91653451395872a410bd0936e37d985.jpg" alt="ZIM" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">ZIM</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="963efa182e8e0684e53a0e83be701e40.jpg" alt="SAP" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">SAP</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="ae2c079dec8b097b8aa148f3614a1344.jpg" alt="כלמוביל" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">כלמוביל</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="25c7862ebc68a771c32d62e45bc700ef.jpg" alt="Candex" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">Candex</span></div>
+
+<div style="flex: 0 0 auto; width: 320px; height: 230px; border-radius: 14px; overflow: hidden; position: relative" class="mv-zoom"><img src="2c234a000d829386fccb40c1df7d2328.jpg" alt="נתיב העשרה" style="width: 100%; height: 100%; object-fit: cover"><span dir="rtl" style="position: absolute; right: 10px; bottom: 10px; background: #ffffff; color: #040502; padding: 5px 12px; border-radius: 999px; font-size: 14px; font-weight: 700">נתיב העשרה</span></div>
+
+</div>
+</div>
+</section>
+
+<section id="cities" style="background: #eff3f6; padding: 60px 24px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="mv-rv" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div class="mv-ov">רשויות · יישובים · קהילות</div>
+<h2 class="mv-h2">ימי בריאות גם לתושבים.</h2>
+<p style="margin: 0; font-size: 18px; color: #2c2d30">אנחנו מפיקים ימי בריאות ואירועי wellness גם לרשויות מקומיות ויישובים. בפרויקט RISE בנתיב העשרה, "עושים מקום לעצמנו", התושבים נהנו מטיפולים, מדיטציה במציאות מדומה, בדיקות ראייה, מבחני תגובה ויכולת גופנית ועמדת תזונה, בשיתוף איכילוב WELL.</p>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="align-self: flex-start; text-decoration: none; background: #040502; color: #ffffff; padding: 16px 28px; border-radius: 999px; font-size: 18px; font-weight: 700">יום בריאות לרשות או ליישוב</a>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div class="mv-zoom mv-fd" style="--d: 0ms; border-radius: 12px"><img src="2c234a000d829386fccb40c1df7d2328.jpg" alt="עמדת טיפולים לתושבים" style="width: 100%; height: 270px; object-fit: cover; object-position: center 60%"></div>
+<div class="mv-zoom mv-fd" style="--d: 120ms; border-radius: 12px"><img src="256944cf3e46ae917e00f6640150a7ef.jpg" alt="מדיטציה במציאות מדומה" style="width: 100%; height: 270px; object-fit: cover; object-position: center 40%"></div>
+<div class="mv-zoom mv-fd" style="--d: 240ms; border-radius: 12px"><img src="86749278159ded6932e1f6bebef61676.jpg" alt="מבחן תגובה עם BlazePod" style="width: 100%; height: 270px; object-fit: cover; object-position: 60% center"></div>
+<div class="mv-zoom mv-fd" style="--d: 360ms; border-radius: 12px"><img src="a0d6921c870b4f7e6809c0785a04f514.jpg" alt="קערת אסאי בריאה" style="width: 100%; height: 270px; object-fit: cover; object-position: center 55%"></div>
+<div class="mv-zoom mv-fd" style="--d: 480ms; border-radius: 12px"><img src="552086b0786c896689b1438530482923.jpg" alt="עמדת RISE - עושים מקום לעצמנו" style="width: 100%; height: 270px; object-fit: cover; object-position: center 55%"></div>
+<div class="mv-zoom mv-fd" style="--d: 600ms; border-radius: 12px"><img src="bc3dfa77fcc2acce4c4beeea98f2ae68.jpg" alt="מטפלת בעמדת הטיפולים" style="width: 100%; height: 270px; object-fit: cover; object-position: center 35%"></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 60px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="mv-rv" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div class="mv-ov">יום האישה · חודש המודעות לסרטן השד</div>
+<h2 class="mv-h2">בדיקה אחת שיכולה לעשות את ההבדל - בלי לצאת מהמשרד.</h2>
+<p style="margin: 0; font-size: 18px; color: #2c2d30">ימי בדיקות כירורג שד לעובדות בתוך הארגון.</p>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="align-self: flex-start; text-decoration: none; background: #040502; color: #ffffff; padding: 16px 28px; border-radius: 999px; font-size: 18px; font-weight: 700">לשריון תאריך ליום האישה</a>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div class="mv-zoom mv-fd" style="--d: 0ms; border-radius: 12px"><img src="761098af107ccb4691ef989f374c371a.jpg" alt="עמדת המודעות לסרטן השד ברכבת ישראל" style="width: 100%; height: 270px; object-fit: cover; object-position: center 40%"></div>
+<div class="mv-zoom mv-fd" style="--d: 120ms; border-radius: 12px"><img src="46dc39c1a3e8f599111a2b4b0352f3c9.jpg" alt="בלוני Pink October ב-Factory 54" style="width: 100%; height: 270px; object-fit: cover; object-position: center 45%"></div>
+<div class="mv-zoom mv-fd" style="--d: 240ms; border-radius: 12px"><img src="d892cff7bdce3fa3bee7cab548202c3c.jpg" alt="גומיות שיער ועטים ממותגים של Factory 54" style="width: 100%; height: 270px; object-fit: cover; object-position: center 30%"></div>
+<div class="mv-zoom mv-fd" style="--d: 360ms; border-radius: 12px"><img src="fda1d4525e38a41a861b0bb37fb24538.jpg" alt="עטים ממותגים של Factory 54" style="width: 100%; height: 270px; object-fit: cover; object-position: center 50%"></div>
+<div class="mv-zoom mv-fd" style="--d: 480ms; border-radius: 12px"><img src="0fbb73c01b58a55267ea47e4da18ff90.jpg" alt="זר פרחים ושלט Pink October" style="width: 100%; height: 270px; object-fit: cover; object-position: center 60%"></div>
+<div class="mv-zoom mv-fd" style="--d: 600ms; border-radius: 12px"><img src="45c7004fd7eecd74906df173f50e6be1.jpg" alt="עמדת מודעות ב-CyberArk" style="width: 100%; height: 270px; object-fit: cover; object-position: center 25%"></div>
+</div>
+</section>
+
+<section id="videos" style="background: #eff3f6; padding: 60px 24px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div class="mv-rv" style="display: flex; flex-direction: column; gap: 10px">
+<div class="mv-ov">וידאו מהשטח</div>
+<h2 class="mv-h2">ככה זה נראה אצל הלקוחות שלנו.</h2>
+</div>
+<figure class="mv-rv" style="margin: 0; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; background: #040502; border-radius: 18px; padding: 24px; color: #ffffff">
+<video src="e9fe6e22366d6ac03529a093a52dedb3.mp4" poster="55b2e5d759ab9bdbb7a0bb9983913fcb.jpg" controls playsinline preload="metadata" style="flex: 2 1 560px; min-width: 0; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #161719"></video>
+<figcaption style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="mv-ov" style="color: #a8a9ad">אסם</div>
+<div style="font-size: 30px; font-weight: 900; line-height: 1.12; letter-spacing: -0.02em">יום בריאות באסם - מהשטח ומהלקוח.</div>
+<p style="margin: 0; font-size: 17px; color: #c7c8cc">עיסויים, בר בריאות ועמדות חוויה לעובדים, וכמה מילים מצוות משאבי האנוש.</p>
+</figcaption>
+</figure>
+<div class="mv-g3" style="gap: 16px">
+<figure class="mv-vid mv-fd" style="--d: 0ms"><video src="60b395507e2b3c537ef713dffb684a6d.mp4" poster="92af554808abbf36d9fa56445ae8860a.jpg" controls playsinline preload="metadata" style="aspect-ratio: 16 / 9"></video><figcaption><b>איכילוב WELL</b><span>סקר פיזיולוגי לעובדים</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 150ms"><video src="a083c59922b3483cc2acf344531aac0f.mp4" poster="12900ec1ac5881fea23b96c0ff7f4a4f.jpg" controls playsinline preload="metadata" style="aspect-ratio: 16 / 9"></video><figcaption><b>נתיב העשרה · RISE</b><span>ימי בריאות לתושבים</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 300ms"><video src="9ccdff32d12e4fd9d86dbdde702a3d09.mp4" poster="d5f2b25a5a188ae366405984eb50a2db.jpg" controls playsinline preload="metadata" style="aspect-ratio: 16 / 9"></video><figcaption><b>נתיב העשרה</b><span>movement & איכילוב WELL לקהילה</span></figcaption></figure>
+</div>
+<div class="mv-g5">
+<figure class="mv-vid mv-fd" style="--d: 0ms"><video src="29920531ead71f894e64cbf24b3e86c7.mp4" poster="559df0f5f842b73e96e5db074364c881.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>אסם · KPMG · Novo Nordisk</b><span>ימי בריאות ומה אומרים בארגון</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 120ms"><video src="268f2a671973695bffd68b91f3d5750d.mp4" poster="b5b0873c8ddcdd313acc8c2a752a69fb.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>movement</b><span>הצצה לפעילויות בארגונים</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 240ms"><video src="6b02f62881e6528dd5d711d7c703dbc0.mp4" poster="bc889aaf409f501411baf3458b84c06a.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>ZIM</b><span>חדר הכושר ומדידות</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 360ms"><video src="0c6692b7c71b01b2430763d87e8478fe.mp4" poster="a080527cee7d0e75bc18969ec2e6c87a.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>SAP</b><span>טורניר פאדל</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 480ms"><video src="a14693caa2bb98711b92e6ad476f73e1.mp4" poster="c986d23bc35242f6365b782320134fdf.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>סקר פיזיולוגי</b><span>מבחני כושר לעובדים</span></figcaption></figure>
+<figure class="mv-vid mv-fd" style="--d: 600ms"><video src="e1863a8e57453170407d36fcea044f98.mp4" poster="54156b2f1aae7a37d2bebdf3bebbbc25.jpg" controls muted loop playsinline preload="metadata"></video><figcaption><b>נתיב העשרה</b><span>סדנת הרפיה לתושבים</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 60px 0; overflow: hidden">
+<div class="mv-rv" style="max-width: 1280px; margin: 0 auto 24px; padding: 0 24px; display: flex; flex-direction: column; gap: 10px">
+<div class="mv-ov">מה עשינו בארגונים</div>
+<h2 class="mv-h2">כל ארגון, תמהיל משלו.</h2>
+</div>
+<div dir="ltr" style="overflow: hidden; width: 100%">
+<div class="mv-slow" style="display: flex; gap: 20px; width: max-content">
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="a3c2214e0ef79cae862e79f95fb8f9ab.jpg" alt="יומיים של בריאות" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">ZIM · חיפה</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">יומיים של בריאות</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">דוכנים, עיסויים, InBody, יוגה, הרצאה ותזונאיות.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="4472c5c5c276250e41846494617321ba.jpg" alt="משלבים ביזנס עם וולנס" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">בזק בינלאומי</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">משלבים ביזנס עם וולנס</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">תוכנית שנתית עם בר בריאות ועיסויים.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="a03262ad44acbf5d31d74a5fa43d36d2.jpg" alt="פאנל גיל המעבר" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">אסם</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">פאנל גיל המעבר</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">שיחה פתוחה עם מומחיות מול אולם מלא.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="da7c3a4f9168bdce63012f58faf81da2.jpg" alt="טורניר פאדל" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">SAP</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">טורניר פאדל</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">בוקר של תנועה, תחרות וגיבוש.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="81421f970c929033def9fcfbd9fc6e00.jpg" alt="עמדות שרוולי לחץ" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">ZIM · אסם · אמדוקס</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">עמדות שרוולי לחץ</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">רגע של התאוששות באמצע יום עבודה.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="e89e41b149f6fd4313e75a0f74f6e5f8.jpg" alt="ירידי עיניים" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">Priority · אסם</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">ירידי עיניים</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">בדיקה ובחירת משקפיים במקום.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="342184976bcedd91aacc9f6ac08cd330.jpg" alt="ימי חיסונים" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">KPMG · Honeycomb</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">ימי חיסונים</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">עמדת חיסונים מסודרת במשרדים.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="ac260fb2d883d64928e682d32b518ed6.jpg" alt="בדיקות כירורג שד" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">רכבת ישראל · Factory 54</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">בדיקות כירורג שד</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">עמדת מודעות ממותגת ובדיקות לעובדות.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="a3c2214e0ef79cae862e79f95fb8f9ab.jpg" alt="יומיים של בריאות" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">ZIM · חיפה</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">יומיים של בריאות</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">דוכנים, עיסויים, InBody, יוגה, הרצאה ותזונאיות.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="4472c5c5c276250e41846494617321ba.jpg" alt="משלבים ביזנס עם וולנס" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">בזק בינלאומי</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">משלבים ביזנס עם וולנס</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">תוכנית שנתית עם בר בריאות ועיסויים.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="a03262ad44acbf5d31d74a5fa43d36d2.jpg" alt="פאנל גיל המעבר" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">אסם</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">פאנל גיל המעבר</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">שיחה פתוחה עם מומחיות מול אולם מלא.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="da7c3a4f9168bdce63012f58faf81da2.jpg" alt="טורניר פאדל" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">SAP</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">טורניר פאדל</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">בוקר של תנועה, תחרות וגיבוש.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="81421f970c929033def9fcfbd9fc6e00.jpg" alt="עמדות שרוולי לחץ" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">ZIM · אסם · אמדוקס</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">עמדות שרוולי לחץ</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">רגע של התאוששות באמצע יום עבודה.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="e89e41b149f6fd4313e75a0f74f6e5f8.jpg" alt="ירידי עיניים" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">Priority · אסם</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">ירידי עיניים</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">בדיקה ובחירת משקפיים במקום.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="342184976bcedd91aacc9f6ac08cd330.jpg" alt="ימי חיסונים" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">KPMG · Honeycomb</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">ימי חיסונים</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">עמדת חיסונים מסודרת במשרדים.</p>
+</div>
+</article>
+
+<article dir="rtl" class="mv-card mv-zoom" style="flex: 0 0 auto; width: 340px; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 14px; display: flex; flex-direction: column">
+<img src="ac260fb2d883d64928e682d32b518ed6.jpg" alt="בדיקות כירורג שד" style="width: 100%; height: 230px; object-fit: cover">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #6c6d72">רכבת ישראל · Factory 54</div>
+<h3 style="margin: 0; font-size: 21px; font-weight: 700; color: #040502">בדיקות כירורג שד</h3>
+<p style="margin: 0; font-size: 15px; color: #2c2d30">עמדת מודעות ממותגת ובדיקות לעובדות.</p>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="press" style="background: #eff3f6; padding: 60px 24px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div class="mv-rv" style="display: flex; flex-direction: column; gap: 10px; max-width: 860px">
+<div class="mv-ov">כתבו עלינו · כלכליסט × movement</div>
+<h2 class="mv-h2">עובדים בריאים, ארגון בריא.</h2>
+<p style="margin: 0; font-size: 19px; color: #2c2d30">סדרת כתבות של כלכליסט בשיתוף קבוצת movement, על הקשר בין בריאות העובדים לפרודוקטיביות ולהצלחת הארגון, ועל מה קורה כשהבריאות מגיעה עד למשרד.</p>
+</div>
+<div class="mv-g3" style="gap: 16px">
+<a href="https://www.calcalist.co.il/local_news/article/hjms2igst" target="_blank" rel="noopener" class="mv-fd" style="--d: 0ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">בריאות ופרודוקטיביות</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">"אם נשמור על עצמנו, נקבל עובדים מחוברים ויעילים יותר"</strong>
+<span style="font-size: 16px; color: #2c2d30">איך תוכנית בריאות ארגונית הופכת לחלק מהאסטרטגיה של החברה.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+<a href="https://www.calcalist.co.il/local_news/article/bjmcnnzyk" target="_blank" rel="noopener" class="mv-fd" style="--d: 180ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">בדיקות במקום העבודה</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">מנצחים את השגרה השוחקת: סייברארק מקצרת את הישיבות</strong>
+<span style="font-size: 16px; color: #2c2d30">בדיקות תקופתיות במשרד, תפריטים בריאים ואימונים מותאמים לעובדים.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+<a href="https://www.calcalist.co.il/local_news/article/ryg3jmabk" target="_blank" rel="noopener" class="mv-fd" style="--d: 360ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">תוכנית בריאות שנתית</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">"כל חטיבה ברפאל זוכה לפעילות בריאות משלה"</strong>
+<span style="font-size: 16px; color: #2c2d30">מעטפת רפואית, הרצאות וסדנאות שמותאמות לכל מחלקה בארגון.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+<a href="https://www.calcalist.co.il/local_news/article/rkwsacygq" target="_blank" rel="noopener" class="mv-fd" style="--d: 0ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">תרבות ארגונית</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">"המנהלים התחילו לקיים פגישות עבודה בהליכה"</strong>
+<span style="font-size: 16px; color: #2c2d30">כושר, פילאטיס ובדיקות תקופתיות כחלק משגרת העבודה.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+<a href="https://www.calcalist.co.il/local_news/article/bjdwmonzt" target="_blank" rel="noopener" class="mv-fd" style="--d: 180ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">כושר בארגון</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">1,000 מ"ר של כושר: הצצה לאורח החיים הבריא של עובדי מיקרוסופט</strong>
+<span style="font-size: 16px; color: #2c2d30">פעילות גופנית, תמיכה נפשית ותזונה נכונה לטובת העובדים.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+<a href="https://www.calcalistech.com/ctech/articles/0,7340,L-39305780,00.html" target="_blank" rel="noopener" class="mv-fd" style="--d: 360ms; display: flex; text-decoration: none; color: #040502"><div class="mv-card" style="flex: 1; background: #ffffff; border: 1px solid #dfe2e6; border-radius: 16px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><span style="background: #040502; color: #ffffff; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 700">ריצה וגיבוש</span><span style="font-size: 13px; font-weight: 700; color: #6c6d72">כלכליסט</span></div>
+<strong style="font-size: 21px; font-weight: 900; line-height: 1.25">כך סייעה movement לאלפי עובדים לרוץ את המרתון הראשון בחייהם</strong>
+<span style="font-size: 16px; color: #2c2d30">ליווי של כמה חודשים שהסתיים בקו הסיום של מרתון תל אביב.</span>
+<span style="margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700">לקריאת הכתבה <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+</div></a>
+</div>
+</div>
+</section>
+
+<section id="contact" style="position: relative; overflow: hidden; background: #040502; color: #ffffff; padding: 72px 24px">
+<div aria-hidden="true" style="position: absolute; width: 340px; height: 120px; background: #161719; border-radius: 4px; transform: rotate(45deg); top: 40px; right: -90px"></div>
+<div aria-hidden="true" style="position: absolute; width: 220px; height: 220px; border-radius: 999px; border: 2px solid #2c2d30; bottom: -80px; left: -50px"></div>
+<div style="position: relative; max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; align-items: center; text-align: center">
+<img src="60afa8a6b8d74fb0d053d896f8b0c8b8.png" alt="movement" style="height: 40px; width: auto">
+<div class="mv-ov" dir="ltr" style="color: #a8a9ad">JOIN OUR MOVEMENT.</div>
+<h2 class="mv-h2" style="color: #ffffff; font-size: clamp(34px, 4.8vw, 62px)">זה הזמן להכניס יותר בריאות ואנרגיה לארגון שלכם.</h2>
+<p style="margin: 0; font-size: 21px; color: #c7c8cc">דברו איתנו ונבנה לכם פתרון מותאם אישית, מקצה לקצה, בתוך movement.</p>
+<a href="https://movement4life.co.il/" target="_blank" rel="noopener" class="mv-btn" style="text-decoration: none; background: #ffffff; color: #040502; padding: 18px 36px; border-radius: 999px; font-size: 20px; font-weight: 900">השאירו פרטים ונחזור אליכם</a>
+<div style="font-size: 15px; color: #a8a9ad">הברזל 30, תל אביב · <a href="https://movement4life.co.il/" target="_blank" rel="noopener" dir="ltr" style="color: #a8a9ad">movement4life.co.il</a></div>
+</div>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var R=document.documentElement; R.classList.add('mv-js');
+  var els=[].slice.call(document.querySelectorAll('.mv-rv, .mv-fd'));
+  if(window.IntersectionObserver){var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('is-in');else if(e.boundingClientRect.top>0)e.target.classList.remove('is-in');});},{threshold:0.15,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){rio.observe(el);});}else{els.forEach(function(el){el.classList.add('is-in');});}
+  var slides=[].slice.call(document.querySelectorAll('.mv-slide')), dots=[].slice.call(document.querySelectorAll('.mv-dot')), cap=document.getElementById('mv-cap'), caps=["יוגה על הגג · O-TECH", "שיעור יוגה · כלמוביל", "חדר כושר ארגוני", "מדידות InBody · כלמוביל", "פינת פירות · ZIM", "יום חיסונים · KPMG", "שיעור יוגה · כלמוביל", "התאוששות ושרוולי לחץ · ZIM", "יריד עיניים · Priority", "פאנל גיל המעבר · אסם", "עיסויים · בזק בינלאומי", "חודש המודעות · CyberArk", "טורניר פאדל · SAP", "בר בריאות · ZIM", "חודש המודעות · רכבת ישראל", "Pink October · Factory 54", "הרצאה · ZIM"], i=0, timer;
+  function show(n){i=((n%slides.length)+slides.length)%slides.length;slides.forEach(function(s,k){s.style.opacity=k===i?'1':'0';s.style.transform='scale('+(k===i?1.02:1)+')';});dots.forEach(function(d,k){d.style.width=(k===i?28:10)+'px';d.style.background=k===i?'#040502':'#c7c8cc';});if(cap)cap.textContent=caps[i];}
+  function start(){clearInterval(timer);timer=setInterval(function(){show(i+1);},2400);}
+  [].forEach.call(document.querySelectorAll('[data-next]'),function(b){b.addEventListener('click',function(){show(i+1);start();});});
+  [].forEach.call(document.querySelectorAll('[data-prev]'),function(b){b.addEventListener('click',function(){show(i-1);start();});});
+  dots.forEach(function(d){d.addEventListener('click',function(){show(+d.getAttribute('data-go'));start();});});
+  start();
+  var box=document.getElementById('mv-count-box'), num=document.getElementById('mv-count'), counted=false, raf;
+  function run(){if(counted)return;counted=true;cancelAnimationFrame(raf);var t0=Date.now(),D=3200,N=2000;(function tick(){var k=Math.min(1,(Date.now()-t0)/D);var e=k<0.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;num.textContent=Math.max(1,Math.round(N*e)).toLocaleString('en-US');if(k<1)raf=requestAnimationFrame(tick);})();}
+  if(box&&window.IntersectionObserver){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)run();else{counted=false;cancelAnimationFrame(raf);num.textContent='0';}});},{threshold:0.3}).observe(box);}else{run();}
+  var ac;
+  document.addEventListener('pointerdown',function(ev){var t=ev.target&&ev.target.closest?ev.target.closest('a, button'):null;if(!t)return;try{var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ac=ac||new AC();if(ac.state==='suspended')ac.resume();var n=ac.currentTime,len=Math.floor(ac.sampleRate*0.03),buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);for(var q=0;q<len;q++)d[q]=(Math.random()*2-1)*Math.pow(1-q/len,6);var s=ac.createBufferSource();s.buffer=buf;var f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=2600;f.Q.value=1.2;var g=ac.createGain();g.gain.setValueAtTime(0.5,n);s.connect(f);f.connect(g);g.connect(ac.destination);s.start(n);}catch(err){}},true);
+})();
+</script>
+</body>
+</html>
